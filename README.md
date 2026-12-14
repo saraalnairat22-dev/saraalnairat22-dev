@@ -1,301 +1,158 @@
 
+<!-- Sara Alnairat | AI & Robotics -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A16,40:065F46,75:10B981,100:D6B779&height=230&section=header&text=Sara%20Alnairat&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20%7C%20DATA%20ANALYSIS%20%7C%20MACHINE%20LEARNING%20%7C%20ROBOTICS&descAlignY=61&descSize=15" width="100%" />
-
-#  Hi there 👋, I'm Sara!
-
-### Artificial Intelligence Student | Aspiring AI Engineer
-
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B0A,35:063D2D,70:087A54,100:20D68B&height=250&section=header&text=SARA%20ALNAIRAT&fontSize=54&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20ROBOTICS%20%7C%20INTELLIGENT%20SYSTEMS&descAlignY=62&descSize=14" width="100%" />
 
 <a href="https://www.linkedin.com/in/sara-alnairat-4336aa297/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-D6B779?style=for-the-badge&logo=linkedin&logoColor=071A16" />
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-20D68B?style=for-the-badge&logo=linkedin&logoColor=06130F"/>
 </a>
+
 <a href="https://github.com/saraalnairat22-dev">
-<img src="https://img.shields.io/badge/GitHub-Follow-065F46?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GITHUB-FOLLOW-101A17?style=for-the-badge&logo=github&logoColor=20D68B"/>
 </a>
-<a href="mailto:saraalnairat22@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-10B981?style=for-the-badge&logo=gmail&logoColor=white" />
+
+<a href="https://saraalnairat22-dev.github.io/">
+<img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE-20D68B?style=for-the-badge&logo=googlechrome&logoColor=06130F"/>
 </a>
+
+### AI Student · Robotics Enthusiast · Builder of Intelligent Solutions
+
+*"Turning ideas into intelligent systems — one experiment at a time."*
 
 </div>
 
-## 💚 About Me
-
-I'm Sara Alnairat, an Artificial Intelligence student at **Al-Zaytoonah University of Jordan**, passionate about building intelligent solutions that address real-world problems.
-
-My interests include:
-
-- 🧠 Artificial Intelligence and Machine Learning
-- 📊 Data Analysis and Data-Driven Decision Making
-- 💬 Natural Language Processing (NLP)
-- 🤖 Robotics and Embedded Systems
-- 🏥 AI applications in healthcare and movement monitoring
-- 🚀 Building practical projects and continuously improving my skills
-
-I believe in learning by doing, experimenting with data, and turning ideas into practical projects.
-
 ---
 
-## 🛠️ Technical Skills
+## ◈ ABOUT ME
 
-### 💻 Programming & Development
+I'm **Sara Alnairat**, an Artificial Intelligence student at **Al-Zaytoonah University of Jordan**.
 
-<p>
-<img src="https://img.shields.io/badge/Python-065F46?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-071A16?style=for-the-badge&logo=postgresql&logoColor=D6B779" />
-<img src="https://img.shields.io/badge/Git%20%26%20GitHub-065F46?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Jupyter-071A16?style=for-the-badge&logo=jupyter&logoColor=D6B779" />
+I enjoy combining software, data, and hardware to explore practical solutions to real-world problems.
+
+- 🧠 Machine Learning, Deep Learning, NLP and Computer Vision.
+- 🤖 Robotics, Arduino, Sensors and Embedded Systems.
+- 📊 Data Science and Intelligent Applications.
+- 🚀 Building AI projects and practical engineering solutions.
+
+## ◈ AREAS OF INTEREST
+
+| ARTIFICIAL INTELLIGENCE | ROBOTICS | DATA SCIENCE |
+|:---:|:---:|:---:|
+| Machine Learning | Arduino | Data Analysis |
+| Deep Learning | Sensors | Big Data |
+| Computer Vision | Autonomous Systems | Data Processing |
+| NLP | Motor Control | Model Evaluation |
+
+## ◈ TECH STACK
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,cpp,arduino,html,css,js,git,github,vscode,linux,mysql&theme=dark"/>
 </p>
 
-### 📊 Data Analysis & Machine Learning
-
-<p>
-<img src="https://img.shields.io/badge/Pandas-065F46?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-071A16?style=for-the-badge&logo=numpy&logoColor=10B981" />
-<img src="https://img.shields.io/badge/Scikit--learn-065F46?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/PySpark-071A16?style=for-the-badge&logo=apachespark&logoColor=D6B779" />
-<img src="https://img.shields.io/badge/Streamlit-065F46?style=for-the-badge&logo=streamlit&logoColor=white" />
-</p>
-
-### 🤖 AI & Robotics
-
-<p>
-<img src="https://img.shields.io/badge/Machine%20Learning-065F46?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Natural%20Language%20Processing-071A16?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Data%20Analysis-065F46?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Arduino-071A16?style=for-the-badge&logo=arduino&logoColor=10B981" />
+<p align="center">
+<img src="https://img.shields.io/badge/Machine%20Learning-0B3D2E?style=for-the-badge&logo=scikitlearn&logoColor=20D68B"/>
+<img src="https://img.shields.io/badge/Deep%20Learning-0B3D2E?style=for-the-badge&logo=pytorch&logoColor=20D68B"/>
+<img src="https://img.shields.io/badge/Computer%20Vision-0B3D2E?style=for-the-badge&logo=opencv&logoColor=20D68B"/>
+<img src="https://img.shields.io/badge/Streamlit-0B3D2E?style=for-the-badge&logo=streamlit&logoColor=20D68B"/>
+<img src="https://img.shields.io/badge/PySpark-0B3D2E?style=for-the-badge&logo=apachespark&logoColor=20D68B"/>
 </p>
 
 ---
 
-## 🚀 Featured Projects
+## ◈ FEATURED PROJECTS
 
-### 🏡 [House Price Prediction](https://github.com/saraalnairat22-dev/house-price-prediction)
+### 🤖 NEXORA AI — Enterprise Risk & Operations Agent
 
-A Machine Learning project developed using Python and Jupyter Notebook to explore house price prediction.
+An AI-agent project exploring enterprise IT operations and incident-management workflows using BPI Challenge 2014 process data.
 
-- **Tools:** Python, Jupyter Notebook, Pandas, Scikit-learn.
-- **Goal:** Explore housing data and build a model to estimate house prices.
-- **Focus:** Data preprocessing, feature analysis, and Machine Learning.
-- 🔗 **[View Project on GitHub](https://house-price-prediction-saraalnairat.streamlit.app/)**
+**Technologies:** Python · AI Agents · Streamlit · Data Processing
 
-### 📉 [Customer Churn Prediction](https://github.com/saraalnairat22-dev/customer-churn-prediction)
+[View Project](https://github.com/Sad3nwl/NEXORA-AI)
 
-A Machine Learning project that predicts customer churn using Python, with a Streamlit application for interactive predictions.
+### 📡 NetSense AI
 
-- **Tools:** Python, Jupyter Notebook, Pandas, Scikit-learn, Streamlit.
-- **Goal:** Predict whether customers are likely to leave a service.
-- **Models:** Logistic Regression and Random Forest.
-- **Best recorded accuracy:** 80.38% using Logistic Regression.
-- **Cross-validation ROC-AUC:** 0.8461.
-- 🔗 **[View Project on GitHub](https://customer-churn-prediction-sara.streamlit.app/)**
+A deep-learning project exploring network KPI forecasting and anomaly detection for telecommunications time series.
 
-### 💬 Twitter Entity Sentiment Analysis
+**Technologies:** LSTM · Time Series · Anomaly Detection
 
-An NLP project that analyzes sentiment in tweets associated with different entities.
+### 🦺 SafeYouth AI
 
-- **Dataset:** 61,121 tweets.
-- **Tools:** Python, TF-IDF, Logistic Regression.
-- **Accuracy:** 53.8%.
-- **Goal:** Explore text classification and sentiment analysis.
+A computer-vision project using object detection and tracking to explore video-based safety monitoring.
 
-### 🌸 Iris Classification with PySpark
+**Technologies:** YOLO · Object Tracking · Computer Vision · Dashboard
 
-A classification project applying distributed data processing concepts.
+### 🧠 NeuroAssist AI
 
-- **Tools:** Python, PySpark, Decision Tree.
-- **Accuracy:** 97.78%.
-- **Goal:** Apply machine learning techniques using the Spark ecosystem.
+A research prototype exploring movement-pattern analysis and longitudinal monitoring in a Parkinson's-related context.
 
-### 🧠 NeuroAssist AI — In Development
+**Technologies:** Python · Streamlit · Movement Analysis
 
-An AI research and prototyping project focused on analyzing movement patterns and monitoring changes over time in people with Parkinson's disease.
-
-- **Focus:** Movement analysis and longitudinal monitoring.
-- **Goal:** Explore how AI could support healthcare professionals.
-- **Status:** Prototype under development; not clinically validated for diagnosis.
+*This is a research prototype, not a clinically validated diagnostic system.*
 
 ### 🤖 Autonomous Sumo Robot
 
-A hands-on robotics project involving the design and development of an autonomous sumo robot.
+A practical robotics project involving Arduino, sensors, motor drivers and autonomous control.
 
-- **Hardware:** Arduino Mega, sensors, DC motors, and motor drivers.
-- **Focus:** Sensor integration, motor control, and autonomous behavior.
-- **Achievement:** Participated in the 5th National Sumo Robots Championship and advanced to the knockout rounds.
+**Technologies:** Arduino · Sensors · Robotics · Motor Control
 
-### 🦊 Dopa do — Assistive Learning Concept
+### 📊 Other Machine Learning Projects
 
-An educational technology concept designed to support children who experience attention-related learning difficulties.
-
-- **Concept:** Interactive learning activities, memory games, timers, and rewards.
-- **Hardware concept:** Raspberry Pi and touchscreen.
-- **Goal:** Encourage engagement and support learning activities.
+- Customer Churn Prediction.
+- House Price Prediction.
+- Twitter Entity Sentiment Analysis.
+- Iris Classification with PySpark.
 
 ---
 
-## 🎓 Certifications & Training
+## ◈ LEADERSHIP & COMMUNITY
 
-### 🧠 Artificial Intelligence & Machine Learning
+- IEEE Women in Engineering (WIE) — Secretary & Treasurer.
+- IEEE Student Member.
+- IEEE Robotics & Automation Society activities.
+- Robotics Instructor & Trainer.
+- Four university Honor Board recognitions.
 
-| Course / Certificate | Organization | Duration |
-|---|---|---:|
-| Python – Machine Learning – AI | The Hope International Company | 60 hours |
-| Introduction to Machine Learning | Makani Training Company | 5 hours |
-| Deep Learning | Qafza Tech | 3 hours |
-| Choose Your Data Roles / Career | Qafza Tech | 3 hours |
-| Python Workshop | Qafza Tech | 3 hours |
+## ◈ CURRENT LEARNING
 
-### 💻 Technology & Engineering
-
-| Workshop / Certificate | Organization | Duration |
-|---|---|---:|
-| Amazon Web Services (AWS) | Makani Training Company | 3 hours |
-| Introduction to Database | Makani Training Company | 3 hours |
-| Introduction to Embedded Systems | Makani Training Company | 3 hours |
-| Digital Transformation | Makani Training Company | 2 hours |
-
-### 🌱 Professional Development
-
-| Workshop | Organization | Duration |
-|---|---|---:|
-| Social Safety | Makani Training Company | 3 hours |
-| LinkedIn & CV Workshop | Makani Training Company | 2 hours |
+- Applied Machine Learning.
+- Deep Learning.
+- Natural Language Processing.
+- Computer Vision.
+- Big Data.
+- Robotics and Embedded Systems.
+- AI Agents and Intelligent Applications.
 
 ---
 
-## 💚 IEEE Leadership & Membership
+## ◈ GITHUB STATISTICS
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/IEEE-Student%20Member-065F46?style=for-the-badge&logo=ieee&logoColor=white" />
-<img src="https://img.shields.io/badge/IEEE%20RAS-Student%20Member-10B981?style=for-the-badge" />
-<img src="https://img.shields.io/badge/IEEE%20WIE-Secretary%20%26%20Treasurer-D6B779?style=for-the-badge" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=saraalnairat22-dev&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=07110D&title_color=20D68B&icon_color=20D68B&text_color=E8F5EE"/>
 
-</div>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saraalnairat22-dev&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=07110D&title_color=20D68B&text_color=E8F5EE"/>
 
-### 💼 Leadership & Community Involvement
-
-- **IEEE Women in Engineering (WIE)** — Secretary & Treasurer.
-- **IEEE Robotics & Automation Society (RAS)** — Student Member.
-- **IEEE Student Member** — Technical learning and professional development.
-- **University Event Organization** — Participation in organizing a university conference/event.
-
-### 🔧 IEEE Technical Activities
-
-**Arduino Simulation Workshop — IEEE RAS**
-
-Al-Zaytoonah University of Jordan.
-
-Participated in a workshop covering:
-
-- Arduino fundamentals.
-- Electronic circuit simulation.
-- Basic smart projects using virtual tools.
-
----
-
-
----
-
-
----
-
-
----
-
-## 👩‍🏫 Teaching & Technical Experience
-
-### 🤖 Robotics Instructor & Trainer
-**Al-Zaytoonah University of Jordan — Faculty of Science**
-
-- Delivered robotics training and explained technical concepts to students.
-- Provided hands-on training and practical guidance.
-- Helped students understand robotics fundamentals through practical activities.
-
-### 🏫 Robotics Instructor & Trainer
-**Al-Mashreq School**
-
-- Taught students robotics concepts and technical fundamentals.
-- Delivered practical training activities to help students apply what they learned.
-- Guided students through hands-on robotics learning.
-- Encouraged problem-solving, creativity, and technical exploration.
-
----
-
-
-
-## 🛡️ Projects in Development
-
-### 🛰️ AI-Based Area Protection Concept
-
-Currently exploring an idea for an intelligent system designed to help protect and monitor areas using technology and Artificial Intelligence.
-
-- **Focus:** AI, intelligent monitoring, and area protection.
-- **Goal:** Explore how technology can help identify potential risks and support timely responses.
-- **Status:** Idea development and initial research.
-
-The project is in the conceptual stage; its final features and implementation approach are still being explored.
-
----
-
-
-
-## 🏆 Achievements & Activities
-
-- 🏅 Recognized on the university Honor Board four times.
-- 🤖 Participated in the SUMO Robot Contest 2026 at Al Hussein Technical University (HTU).
-- 🔧 Participated in an IEEE RAS Arduino Simulation Workshop.
-- 💚 Serving as Secretary & Treasurer in IEEE WIE.
-- 📚 Completed specialized training in Python, Machine Learning, Deep Learning, and AI.
-- 🌱 Continuously building technical projects and expanding practical experience.
-
----
-
-## 📚 Currently Learning
-
-- Applied Machine Learning
-- Deep Learning
-- Natural Language Processing
-- Big Data and PySpark
-- Data Analysis and Model Evaluation
-- AI Applications in Healthcare
-- Robotics and Embedded Systems
-- Model Deployment and Software Development Practices
-
----
-
-## 📈 GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=saraalnairat22-dev&show_icons=true&theme=merko&hide_border=true&rank_icon=github" alt="Sara's GitHub statistics" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saraalnairat22-dev&layout=compact&theme=merko&hide_border=true" alt="Most used programming languages" />
-
-<img src="https://streak-stats.demolab.com?user=saraalnairat22-dev&theme=merko&hide_border=true" alt="GitHub contribution streak" />
+<img width="85%" src="https://streak-stats.demolab.com?user=saraalnairat22-dev&theme=dark&hide_border=true&background=07110D&ring=20D68B&fire=20D68B&currStreakLabel=20D68B"/>
 
 </div>
 
 ---
 
-## 🌐 Connect With Me
-
 <div align="center">
 
-<a href="https://www.linkedin.com/in/sara-alnairat/">
-<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-D6B779?style=for-the-badge&logo=linkedin&logoColor=071A16" />
+### LET'S BUILD WHAT'S NEXT.
+
+<a href="https://saraalnairat22-dev.github.io/">
+<img src="https://img.shields.io/badge/VISIT%20MY%20PORTFOLIO-20D68B?style=for-the-badge&logo=googlechrome&logoColor=06130F"/>
 </a>
 
-<a href="https://github.com/saraalnairat22-dev">
-<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Projects-065F46?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://www.linkedin.com/in/sara-alnairat-4336aa297/">
+<img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-101A17?style=for-the-badge&logo=linkedin&logoColor=20D68B"/>
 </a>
 
-<br /><br />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:20D68B,50:087A54,100:050B0A&height=120&section=footer" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A16,50:065F46,100:D6B779&height=120&section=footer" width="100%" />
-
-### “Learning, building, and turning ideas into intelligent solutions.”
+**AI × ROBOTICS × INNOVATION**
 
 </div>
