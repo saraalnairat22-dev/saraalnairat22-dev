@@ -19,6 +19,8 @@
 
 ---
 
+<div align="center"><img src="./assets/robot-hero.svg" width="100%" alt="Animated AI robot" /></div>
+
 ## ◈ About Me
 
 I'm **Sara Alnairat**, a builder working where **software, data and hardware** meet. I design AI models, develop intelligent applications and bring them into the physical world through robotics. Currently studying Artificial Intelligence at **Al-Zaytoonah University of Jordan**.
@@ -73,6 +75,8 @@ Data processing, time-series analysis and interactive dashboards.
 ---
 
 ## ◈ Robotics System
+
+<div align="center"><img src="./assets/sumo-robot.svg" width="100%" alt="Animated sumo robots" /></div>
 
 How I think about building an intelligent robot, end to end:
 
