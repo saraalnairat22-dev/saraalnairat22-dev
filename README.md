@@ -1,146 +1,58 @@
- <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B18,50:063B63,100:00B8D9&height=200&section=header&text=SARA%20ALNAIRAT&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=ARTIFICIAL%20INTELLIGENCE%20%2F%20ROBOTICS&descSize=15&descAlignY=63" width="100%"/>
-
-# ENGINEERING THE FUTURE.
-
-**AI STUDENT · ROBOTICS DEVELOPER · TECHNOLOGY ENTHUSIAST**
-
-[PORTFOLIO](https://saraalnairat22-dev.github.io/) &nbsp; | &nbsp; [LINKEDIN](https://www.linkedin.com/in/sara-alnairat-4336aa297/) &nbsp; | &nbsp; [CONTACT](mailto:saraalnairat22@gmail.com)
-
+<div align="center">
+  <img src="assets/sara-about.svg" width="100%" alt="Sara Alnairat - AI and Robotics Developer" />
 </div>
 
 ---
 
 <div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=42D9F5&center=true&vCenter=true&width=650&lines=BUILDING+INTELLIGENT+SYSTEMS;EXPLORING+AUTONOMOUS+ROBOTICS;TURNING+IDEAS+INTO+ENGINEERING" alt="Typing SVG"/>
-
+  <img src="assets/sara-stack.svg" width="100%" alt="Tech stack" />
 </div>
-
-## 01 — SYSTEM PROFILE
-
-I'm an Artificial Intelligence student at **Al-Zaytoonah University of Jordan**, passionate about the intersection of intelligent software and physical machines.
-
-My goal is to develop practical intelligent systems through experimentation, engineering, and continuous learning.
-
-```text
-IDENTITY       AI & Robotics Developer
-EDUCATION      Artificial Intelligence
-FOCUS          Machine Learning / Computer Vision
-INTERESTS      Autonomous Systems / Robotics
-LOCATION       Amman, Jordan
-MISSION        Engineer technology for the real world
-```
-
-## 02 — ENGINEERING DOMAINS
-
-<div align="center">
-
-| DOMAIN | FOCUS |
-|:---|:---|
-| ARTIFICIAL INTELLIGENCE | Intelligent agents and predictive systems |
-| COMPUTER VISION | Detection, tracking and image processing |
-| ROBOTICS | Autonomous movement and embedded systems |
-| DEEP LEARNING | Neural networks and time-series forecasting |
-| SOFTWARE ENGINEERING | Applications, APIs and dashboards |
-
-</div>
-
-## 03 — SELECTED PROJECTS
-
-<details open>
-<summary><b>01 / NEXORA AI — Enterprise Intelligence Agent</b></summary>
-
-Enterprise risk analysis, anomaly detection, and operational intelligence.
-
-`PYTHON` `SCIKIT-LEARN` `STREAMLIT`
-</details>
-
-<details>
-<summary><b>02 / NetSense AI — Network Intelligence</b></summary>
-
-Network KPI forecasting and anomaly detection using deep learning.
-
-`LSTM` `TIME SERIES` `DEEP LEARNING`
-</details>
-
-<details>
-<summary><b>03 / SafeYouth AI — Computer Vision</b></summary>
-
-Safety-monitoring prototype combining object detection and multi-object tracking.
-
-`YOLO` `OPENCV` `OBJECT TRACKING`
-</details>
-
-<details>
-<summary><b>04 / NeuroAssist AI — Decision Support</b></summary>
-
-Non-diagnostic research prototype exploring machine learning for Parkinson's-related analysis.
-
-`PYTHON` `STREAMLIT` `MACHINE LEARNING`
-</details>
-
-<details>
-<summary><b>05 / MathDrive AI — Intelligent Vehicle Interface</b></summary>
-
-Vehicle dashboard prototype integrating computer vision with a real-time application.
-
-`REACT` `FASTAPI` `YOLO`
-</details>
-
-## 04 — ROBOTICS ARENA
-
-<div align="center">
-
-### AUTONOMOUS SUMO ROBOT
-
-<img src="./assets/sumo-robot.svg" width="85%" alt="Autonomous Sumo Robot"/>
-
-**SENSE → DECIDE → ACT**
-
-Exploring autonomous systems, sensor integration, embedded control, and real-world robotics engineering.
-
-</div>
-
-## 05 — TECHNICAL TOOLKIT
-
-**PROGRAMMING**
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,html,css&theme=dark"/>
-</p>
-
-**AI & DATA SCIENCE**
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn&theme=dark"/>
-</p>
-
-**DEVELOPMENT ENVIRONMENT**
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker,react&theme=dark"/>
-</p>
-
-## 06 — COMMUNITY & LEADERSHIP
-
-**IEEE ZUJ — Women in Engineering**
-
-Secretary & Treasurer.
-
-Interested in robotics education, STEM activities, technical workshops, and empowering students through technology.
 
 ---
 
 <div align="center">
+  <img src="assets/sumo-robot.svg" width="100%" alt="Autonomous sumo robots" />
+</div>
 
-### THE FUTURE IS NOT BUILT. IT IS ENGINEERED.
+---
 
-[EXPLORE MY PORTFOLIO ↗](https://saraalnairat22-dev.github.io/)
+<div align="center">
+  <img src="assets/sara-projects.svg" width="100%" alt="Featured projects" />
+</div>
 
-[CONNECT ON LINKEDIN ↗](https://www.linkedin.com/in/sara-alnairat-4336aa297/)
+---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B8D9,50:063B63,100:050B18&height=120&section=footer" width="100%"/>
+<div align="center">
+  <img src="assets/sara-leadership.svg" width="100%" alt="Leadership and achievements" />
+</div>
+
+---
+
+<h2 align="center">◈ GITHUB ACTIVITY</h2>
+
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=saraalnairat22-dev&show_icons=true&border_color=39414B&bg_color=090B0E&title_color=F5F7F9&icon_color=42D9F5&text_color=B6C0C9&include_all_commits=true" alt="GitHub statistics" />
+  <img height="175" src="https://streak-stats.demolab.com?user=saraalnairat22-dev&border=39414B&background=090B0E&ring=42D9F5&fire=42D9F5&currStreakLabel=42D9F5&sideLabels=B6C0C9&dates=858F99&currStreakNum=F5F7F9&sideNums=F5F7F9" alt="GitHub streak" />
+  <br/>
+  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=saraalnairat22-dev&bg_color=090B0E&color=C4CCD4&line=42D9F5&point=F5F7F9&area=true&hide_border=true" alt="Contribution activity graph" />
+</div>
+
+---
+
+<h2 align="center">◈ LET'S CONNECT</h2>
+
+<div align="center">
+
+I'm always open to collaborating on AI and robotics projects.
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-090B0E?style=for-the-badge&logo=linkedin&logoColor=42D9F5)](https://www.linkedin.com/in/sara-alnairat-4336aa297/)
+[![Email](https://img.shields.io/badge/EMAIL-090B0E?style=for-the-badge&logo=gmail&logoColor=42D9F5)](mailto:saraalnairat22@gmail.com)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-090B0E?style=for-the-badge&logo=googlechrome&logoColor=42D9F5)](https://saraalnairat22-dev.github.io/)
+
+*"The future is not built. It is engineered."*
+
+<sub>SARA ALNAIRAT · AI & ROBOTICS · 2026</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020304,50:171B20,100:020304&height=110&section=footer" width="100%" alt="" />
 
 </div>

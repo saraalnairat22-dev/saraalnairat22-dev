@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480"><style>
+text{font-family:Segoe UI,Helvetica,Arial,sans-serif}
+.p{animation:p 2s ease-in-out infinite}@keyframes p{50%{opacity:.25}}
+.f{animation:f 3.5s ease-in-out infinite}@keyframes f{50%{transform:translateY(-10px)}}
+.e{animation:e 4s infinite;transform-box:fill-box;transform-origin:center}@keyframes e{0%,91%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+.r{animation:r 20s linear infinite}@keyframes r{to{transform:rotate(360deg)}}
+.d{stroke-dasharray:7 9;animation:d 1.4s linear infinite}@keyframes d{to{stroke-dashoffset:-32}}
+.a{animation:a 4s ease-in-out infinite}@keyframes a{0%,100%{transform:translateX(0)}45%{transform:translateX(125px)}65%{transform:translateX(195px)}}
+.b{animation:b 4s ease-in-out infinite}@keyframes b{0%,45%,100%{transform:translateX(0)}65%{transform:translateX(70px)}}
+</style>
+<defs><radialGradient id="g" cx=".7" cy=".4" r=".9"><stop offset="0" stop-color="#161C24"/><stop offset="1" stop-color="#050608"/></radialGradient></defs>
+<rect x="1" y="1" width="998" height="478" rx="22" fill="url(#g)" stroke="#39414B" stroke-width="2"/>
+<circle class="p" cx="38" cy="38" r="6" fill="#42D9F5"/>
+<text x="56" y="43" font-size="13" fill="#B6C0C9" letter-spacing="3">SARA@ROBOTICS / PROFILE</text>
+<text x="962" y="43" font-size="13" fill="#42D9F5" letter-spacing="3" text-anchor="end">SYSTEM ONLINE</text>
+<path d="M30 65H970" stroke="#2A313A"/><text x="50" y="130" font-size="15" fill="#858F99" letter-spacing="5">HELLO, I'M</text><text x="48" y="195" font-size="60" fill="#F5F7F9" font-weight="700">Sara</text><text x="48" y="255" font-size="60" fill="#B6C0C9" font-weight="700">Alnairat</text><text x="50" y="310" font-size="25" fill="#42D9F5" font-weight="600" letter-spacing="2">AI &amp; ROBOTICS DEVELOPER</text><text x="50" y="347" font-size="17" fill="#9BA6B0" >Building machines that sense, think and act.</text><text x="50" y="427" font-size="12" fill="#858F99" letter-spacing="3">EDUCATION</text><text x="50" y="452" font-size="15" fill="#F5F7F9" >Artificial Intelligence</text><text x="365" y="427" font-size="12" fill="#858F99" letter-spacing="3">UNIVERSITY</text><text x="365" y="452" font-size="15" fill="#F5F7F9" >Al-Zaytoonah University of Jordan</text><text x="690" y="427" font-size="12" fill="#858F99" letter-spacing="3">FOCUS</text><text x="690" y="452" font-size="15" fill="#F5F7F9" >ML / Vision / Robotics</text><path d="M30 395H970" stroke="#2A313A"/>
+<g fill="none" stroke="#42D9F5" opacity=".55"><path class="d" d="M555 140H615L660 185"/><path class="d" d="M950 140H880L835 185"/><path class="d" d="M555 330H615L660 285"/><path class="d" d="M950 330H880L835 285"/></g>
+<g class="r" style="transform-origin:748px 230px" fill="none" stroke="#56616D"><circle cx="748" cy="230" r="155" stroke-dasharray="3 12"/></g>
+<ellipse cx="748" cy="372" rx="100" ry="12" fill="#42D9F5" opacity=".15"/>
+<g class="f"><path d="M748 135V105" stroke="#C4CCD4" stroke-width="5"/><circle class="p" cx="748" cy="100" r="11" fill="#42D9F5"/>
+<rect x="670" y="135" width="156" height="110" rx="38" fill="#C4CCD4"/><rect x="687" y="154" width="122" height="72" rx="26" fill="#080B10"/>
+<circle class="e" cx="720" cy="184" r="15" fill="#42D9F5"/><circle class="e" cx="776" cy="184" r="15" fill="#42D9F5"/>
+<path d="M730 207Q748 218 766 207" stroke="#42D9F5" stroke-width="4" fill="none" stroke-linecap="round"/>
+<rect x="687" y="255" width="122" height="94" rx="28" fill="#8F9AA5"/><circle cx="748" cy="300" r="29" fill="#080B10"/><circle class="p" cx="748" cy="300" r="17" fill="#42D9F5"/>
+<rect x="641" y="263" width="34" height="80" rx="17" fill="#C4CCD4"/><rect x="821" y="263" width="34" height="80" rx="17" fill="#C4CCD4"/></g></svg>
