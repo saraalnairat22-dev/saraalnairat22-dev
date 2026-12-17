@@ -1,72 +1,85 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:7f5af0&height=240&section=header&text=Sara%20Alnairat&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20%C3%97%20Robotics%20%C3%97%20Data%20%C3%97%20Innovation&descAlignY=57&descSize=19" width="100%" alt="Sara Alnairat" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07110D,50:0B3D2E,100:20D68B&height=240&section=header&text=SARA%20ALNAIRAT&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20ROBOTICS%20%7C%20INNOVATION&descAlignY=58&descSize=16" width="100%" alt="Sara Alnairat"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=7F5AF0&center=true&vCenter=true&width=720&lines=Building+Intelligent+Systems;AI+Agents+%26+Machine+Learning;Autonomous+Robots+%26+Embedded+Systems;Computer+Vision+%7C+NLP+%7C+Data+Science;From+Idea+to+Code+to+Hardware" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=20D68B&center=true&vCenter=true&width=750&lines=AI+%26+Robotics+Developer;Building+Intelligent+Systems;Machine+Learning+%7C+Computer+Vision;AI+Agents+%7C+Deep+Learning;From+Algorithms+to+Autonomous+Robots" alt="Typing SVG"/>
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/sara-alnairat-4336aa297/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-7F5AF0?style=for-the-badge&logo=googlechrome&logoColor=white)](https://saraalnairat22-dev.github.io/)
-[![GitHub](https://img.shields.io/badge/GitHub-saraalnairat22--dev-181717?style=for-the-badge&logo=github)](https://github.com/saraalnairat22-dev)
-![Location](https://img.shields.io/badge/Based_in-Jordan-7F5AF0?style=for-the-badge)
-![IEEE](https://img.shields.io/badge/IEEE-WIE-00629B?style=for-the-badge&logo=ieee)
-![Views](https://komarev.com/ghpvc/?username=saraalnairat22-dev&style=for-the-badge&color=7f5af0&label=PROFILE+VIEWS)
+<a href="https://www.linkedin.com/in/sara-alnairat-4336aa297/"><img src="https://img.shields.io/badge/LINKEDIN-20D68B?style=for-the-badge&logo=linkedin&logoColor=black"/></a>
+<a href="https://saraalnairat22-dev.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-20D68B?style=for-the-badge&logo=googlechrome&logoColor=black"/></a>
+<a href="mailto:saraalnairat22@gmail.com"><img src="https://img.shields.io/badge/EMAIL-20D68B?style=for-the-badge&logo=gmail&logoColor=black"/></a>
 
-> **Turning ideas into intelligent systems, one experiment at a time.**
+<br/><br/>
+
+<img src="https://img.shields.io/badge/AI%20STUDENT-0B3D2E?style=flat-square"/>
+<img src="https://img.shields.io/badge/ROBOTICS-0B3D2E?style=flat-square"/>
+<img src="https://img.shields.io/badge/IEEE%20WIE-0B3D2E?style=flat-square"/>
+<img src="https://img.shields.io/badge/JORDAN-0B3D2E?style=flat-square"/>
+
+<br/>
+
+**Turning intelligent ideas into real-world solutions.**
 
 </div>
 
 ---
 
-<div align="center"><img src="./assets/robot-hero.svg" width="100%" alt="Animated AI robot" /></div>
+<div align="center">
+<img src="./assets/robot-hero.svg" width="100%" alt="AI Robotics"/>
+</div>
 
-## ◈ About Me
+## `01` — ABOUT ME
 
-I'm **Sara Alnairat**, a builder working where **software, data and hardware** meet. I design AI models, develop intelligent applications and bring them into the physical world through robotics. Currently studying Artificial Intelligence at **Al-Zaytoonah University of Jordan**.
+Hi! I'm **Sara Alnairat**, an Artificial Intelligence student at **Al-Zaytoonah University of Jordan**, passionate about building intelligent systems that connect software, data, and robotics.
 
-```python
-class SaraAlnairat:
-    def __init__(self):
-        self.ai       = ["Machine Learning", "Deep Learning", "NLP", "Computer Vision", "AI Agents"]
-        self.robotics = ["Arduino", "Sensors", "Motor Control", "Embedded Systems"]
-        self.data     = ["Data Analysis", "Big Data", "PySpark", "Model Evaluation"]
-        self.impact   = ["Teaching Robotics", "IEEE WIE", "Community Building"]
+My interests include:
 
-    def mission(self):
-        return "Build intelligent solutions for real-world problems."
-```
+- Artificial Intelligence & Machine Learning
+- Deep Learning & Neural Networks
+- Computer Vision & Object Tracking
+- Natural Language Processing
+- AI Agents & Intelligent Automation
+- Robotics, Arduino & Embedded Systems
+- Data Science & Big Data
+
+**My mission:** Build technology that solves meaningful real-world problems.
 
 ---
 
-## ◈ What I Do
+## `02` — ENGINEERING DOMAINS
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 Artificial Intelligence
-Predictive models, deep learning, NLP and AI agents.
+### 🧠 ARTIFICIAL INTELLIGENCE
+
+Machine Learning, Deep Learning, predictive modeling, AI agents and intelligent decision systems.
 
 </td>
 <td width="50%" valign="top">
 
-### 🤖 Robotics & Embedded
-Autonomous robots using Arduino, sensors and motor control.
+### 🤖 ROBOTICS & AUTOMATION
+
+Autonomous robots, Arduino, sensors, motor drivers, control systems and embedded programming.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 👁️ Computer Vision
-Object detection, tracking and video-based monitoring.
+### 👁️ COMPUTER VISION
+
+Object detection, tracking, image processing and real-time video analytics.
 
 </td>
 <td width="50%" valign="top">
 
-### 📊 Data & Applications
-Data processing, time-series analysis and interactive dashboards.
+### 📊 DATA & INTELLIGENCE
+
+Time-series forecasting, anomaly detection, data processing and interactive dashboards.
 
 </td>
 </tr>
@@ -74,94 +87,159 @@ Data processing, time-series analysis and interactive dashboards.
 
 ---
 
-## ◈ Robotics System
-
-<div align="center"><img src="./assets/sumo-robot.svg" width="100%" alt="Animated sumo robots" /></div>
-
-How I think about building an intelligent robot, end to end:
-
-```mermaid
-flowchart LR
-    A["🌍 Environment"] --> B["📡 Perception<br/>Sensors · Camera"]
-    B --> C["⚙️ Processing<br/>Filtering · Features"]
-    C --> D["🧠 Decision<br/>AI · Control Logic"]
-    D --> E["🎛️ Control<br/>Arduino · Motor Drivers"]
-    E --> F["🦾 Action<br/>Motors · Movement"]
-    F -->|Feedback Loop| A
-```
-
-| Layer | Role | Tools & Concepts |
-|:--|:--|:--|
-| **Sense** | Read the surroundings | Sensors, Cameras |
-| **Think** | Choose the next action | State logic, ML, Computer Vision |
-| **Control** | Translate decisions to signals | Arduino, C++ |
-| **Act** | Move and interact | Motors, Motor Drivers |
-| **Adapt** | Correct and improve | Feedback, Testing, Calibration |
-
----
-
-## ◈ Tech Stack
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,cpp,arduino,html,css,js,git,github,vscode,linux,mysql&theme=dark"/>
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/Machine%20Learning-0B3D2E?style=for-the-badge&logo=scikitlearn&logoColor=20D68B"/>
-<img src="https://img.shields.io/badge/Deep%20Learning-0B3D2E?style=for-the-badge&logo=pytorch&logoColor=20D68B"/>
-<img src="https://img.shields.io/badge/Computer%20Vision-0B3D2E?style=for-the-badge&logo=opencv&logoColor=20D68B"/>
-<img src="https://img.shields.io/badge/Streamlit-0B3D2E?style=for-the-badge&logo=streamlit&logoColor=20D68B"/>
-<img src="https://img.shields.io/badge/PySpark-0B3D2E?style=for-the-badge&logo=apachespark&logoColor=20D68B"/>
-</p>
-
----
-
-## ◈ Featured Projects
-
-| Project | Description | Stack |
-|:--|:--|:--|
-| 🤖 **[NEXORA AI](https://github.com/Sad3nwl/NEXORA-AI)** | Enterprise risk & operations agent exploring IT incident workflows with BPI Challenge 2014 data | Python · AI Agents · Streamlit |
-| 📡 **NetSense AI** | Network KPI forecasting and anomaly detection for telecom time series | LSTM · Time Series |
-| 🦺 **SafeYouth AI** | Video-based safety monitoring with detection and tracking | YOLO · Computer Vision |
-| 🧠 **NeuroAssist AI** | Research prototype for movement-pattern analysis in a Parkinson's-related context *(not a clinically validated diagnostic system)* | Python · Streamlit |
-| ⚔️ **Autonomous Sumo Robot** | Autonomous robot with sensor-based control | Arduino · Sensors · Motor Control |
-
-<details>
-<summary><b>📊 More Machine Learning Projects</b></summary>
-<br/>
-
-- Customer Churn Prediction
-- House Price Prediction
-- Twitter Entity Sentiment Analysis
-- Iris Classification with PySpark
-
-</details>
-
----
-
-## ◈ Leadership & Achievements
-
-- 👩‍💻 **Secretary & Treasurer**, IEEE Women in Engineering (WIE)
-- ⚡ **IEEE Student Member**, active in Robotics & Automation Society activities
-- 🤖 **Robotics Instructor & Trainer**
-- 🏆 **4× University Honor Board** recognition
-
----
-
-## ◈ Currently Exploring
-
-`AI Agents` `Applied ML` `Deep Learning` `NLP` `Computer Vision` `Big Data` `Embedded Systems` `Intelligent Robotics`
-
----
-
-## ◈ GitHub Activity
+## `03` — ROBOTICS LAB
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=saraalnairat22-dev&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saraalnairat22-dev&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top languages" />
+<img src="./assets/sumo-robot.svg" width="100%" alt="Autonomous Sumo Robot Arena"/>
 
-<img src="https://streak-stats.demolab.com?user=saraalnairat22-dev&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+**AUTONOMOUS SUMO ROBOT — SENSE. THINK. ACT.**
+
+</div>
+
+I am interested in designing autonomous robotic systems that perceive their environment, make decisions and execute actions through intelligent control.
+
+```mermaid
+flowchart LR
+    A["Environment"] --> B["Sensors & Vision"]
+    B --> C["Processing"]
+    C --> D["AI Decision"]
+    D --> E["Arduino Control"]
+    E --> F["Motors & Action"]
+    F --> A
+```
+
+---
+
+## `04` — TECHNOLOGY STACK
+
+<div align="center">
+
+### PROGRAMMING & DEVELOPMENT
+
+<img src="https://skillicons.dev/icons?i=python,cpp,html,css,js,git,github,vscode,linux,mysql&theme=dark"/>
+
+### AI, DATA & COMPUTER VISION
+
+<img src="https://img.shields.io/badge/Python-20D68B?style=for-the-badge&logo=python&logoColor=black"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-20D68B?style=for-the-badge&logo=scikitlearn&logoColor=black"/>
+<img src="https://img.shields.io/badge/PyTorch-20D68B?style=for-the-badge&logo=pytorch&logoColor=black"/>
+<img src="https://img.shields.io/badge/OpenCV-20D68B?style=for-the-badge&logo=opencv&logoColor=black"/>
+<img src="https://img.shields.io/badge/Streamlit-20D68B?style=for-the-badge&logo=streamlit&logoColor=black"/>
+<img src="https://img.shields.io/badge/Apache%20Spark-20D68B?style=for-the-badge&logo=apachespark&logoColor=black"/>
+
+### ROBOTICS & HARDWARE
+
+<img src="https://img.shields.io/badge/Arduino-20D68B?style=for-the-badge&logo=arduino&logoColor=black"/>
+<img src="https://img.shields.io/badge/Embedded%20Systems-20D68B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Sensors%20%26%20Control-20D68B?style=for-the-badge"/>
+
+</div>
+
+---
+
+## `05` — FEATURED PROJECTS
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ NEXORA AI
+
+Enterprise AI agent for operational risk analysis and IT incident workflows.
+
+**Stack:** Python · Machine Learning · Streamlit
+
+<a href="https://github.com/Sad3nwl/NEXORA-AI">Explore Project →</a>
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ NetSense AI
+
+Network KPI forecasting and anomaly detection for telecommunications time series.
+
+**Stack:** LSTM · Deep Learning · Time Series
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ SafeYouth AI
+
+Computer vision safety monitoring using object detection and multi-object tracking.
+
+**Stack:** YOLO · OpenCV · Tracking
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ NeuroAssist AI
+
+Research prototype for movement-pattern analysis in a Parkinson's-related context. Not a clinically validated diagnostic system.
+
+**Stack:** Python · Streamlit · Data Analysis
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ Autonomous Sumo Robot
+
+Autonomous robotic competition system using sensors and motor control.
+
+**Stack:** Arduino · C++ · Robotics
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ MathDrive AI
+
+Intelligent automotive dashboard concept combining computer vision and vehicle interaction.
+
+**Stack:** React · Python · YOLO
+
+</td>
+</tr>
+</table>
+
+---
+
+## `06` — LEADERSHIP & EXPERIENCE
+
+- **IEEE Women in Engineering (WIE)** — Secretary & Treasurer.
+- **IEEE Student Member** — Engineering and technology activities.
+- **Robotics Instructor & Trainer** — Robotics education and practical learning.
+- **University Honor Board** — Four-time recognition.
+- **Technical Training** — CEGCO and technology-related learning experiences.
+
+---
+
+## `07` — CURRENTLY EXPLORING
+
+<div align="center">
+
+`AI AGENTS` `MACHINE LEARNING` `DEEP LEARNING`
+
+`COMPUTER VISION` `NLP` `BIG DATA`
+
+`ROBOTICS` `EMBEDDED SYSTEMS` `AUTONOMOUS SYSTEMS`
+
+</div>
+
+---
+
+## `08` — GITHUB ANALYTICS
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=saraalnairat22-dev&show_icons=true&hide_border=true&bg_color=07110D&title_color=20D68B&icon_color=20D68B&text_color=FFFFFF" height="170" alt="GitHub Stats"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saraalnairat22-dev&layout=compact&hide_border=true&bg_color=07110D&title_color=20D68B&text_color=FFFFFF" height="170" alt="Top Languages"/>
+
+<img src="https://streak-stats.demolab.com?user=saraalnairat22-dev&hide_border=true&background=07110D&ring=20D68B&fire=20D68B&currStreakLabel=20D68B&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA" width="80%" alt="GitHub Streak"/>
 
 </div>
 
@@ -169,9 +247,12 @@ flowchart LR
 
 <div align="center">
 
-### LET'S BUILD WHAT'S NEXT
-**AI × ROBOTICS × INNOVATION**
+## LET'S BUILD THE FUTURE.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7f5af0,50:302b63,100:0f0c29&height=120&section=footer" width="100%" alt="" />
+**ARTIFICIAL INTELLIGENCE × ROBOTICS × INNOVATION**
+
+<a href="https://www.linkedin.com/in/sara-alnairat-4336aa297/">CONNECT WITH ME</a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:20D68B,50:0B3D2E,100:07110D&height=120&section=footer" width="100%" alt="Footer"/>
 
 </div>
