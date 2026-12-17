@@ -23,7 +23,25 @@
 ---
 
 <div align="center">
+  <img src="assets/sara-experience.svg" width="100%" alt="Experience and training" />
+</div>
+
+---
+
+<div align="center">
   <img src="assets/sara-leadership.svg" width="100%" alt="Leadership and achievements" />
+</div>
+
+---
+
+<div align="center">
+  <img src="assets/sara-workshops.svg" width="100%" alt="Workshops and competitions" />
+</div>
+
+---
+
+<div align="center">
+  <img src="assets/sara-vision.svg" width="100%" alt="Innovation interests and goal" />
 </div>
 
 ---
