@@ -75,6 +75,14 @@
 <p><code>Python · Pandas · scikit-learn</code></p>
 </td>
 </tr>
+<tr>
+<td width="42%"><img src="assets/projects/protection.gif" width="100%" alt="Protection app animation" /></td>
+<td width="58%">
+<h3>08 · Protection App</h3>
+<p>A web application focused on safety and protection.</p>
+<p><a href="https://tangerine-treacle-f1d7c3.netlify.app"><b>Live Demo ↗</b></a></p>
+</td>
+</tr>
 </table>
 
 ---
