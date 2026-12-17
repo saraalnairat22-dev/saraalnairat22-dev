@@ -1,127 +1,135 @@
  <div align="center">
 
-<img src="./assets/robot-hero.svg" width="100%" alt="Robotics Future"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B18,50:063B63,100:00B8D9&height=200&section=header&text=SARA%20ALNAIRAT&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=ARTIFICIAL%20INTELLIGENCE%20%2F%20ROBOTICS&descSize=15&descAlignY=63" width="100%"/>
 
-# SARA ALNAIRAT
+# ENGINEERING THE FUTURE.
 
-### AI ENGINEER IN THE MAKING · ROBOTICS DEVELOPER
+**AI STUDENT · ROBOTICS DEVELOPER · TECHNOLOGY ENTHUSIAST**
 
-`ARTIFICIAL INTELLIGENCE`　/　`ROBOTICS`　/　`AUTONOMOUS SYSTEMS`
-
-<br/>
-
-**I build intelligent systems that move beyond the screen.**
-
-[PORTFOLIO](https://saraalnairat22-dev.github.io/)　·　[LINKEDIN](https://www.linkedin.com/in/sara-alnairat-4336aa297/)　·　[CONTACT](mailto:saraalnairat22@gmail.com)
+[PORTFOLIO](https://saraalnairat22-dev.github.io/) &nbsp; | &nbsp; [LINKEDIN](https://www.linkedin.com/in/sara-alnairat-4336aa297/) &nbsp; | &nbsp; [CONTACT](mailto:saraalnairat22@gmail.com)
 
 </div>
 
 ---
 
-## 01 / SYSTEM PROFILE
+<div align="center">
 
-I'm an Artificial Intelligence student at **Al-Zaytoonah University of Jordan**, exploring the intersection of intelligent software and physical machines.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=42D9F5&center=true&vCenter=true&width=650&lines=BUILDING+INTELLIGENT+SYSTEMS;EXPLORING+AUTONOMOUS+ROBOTICS;TURNING+IDEAS+INTO+ENGINEERING" alt="Typing SVG"/>
 
-My work focuses on turning ideas into practical systems — from machine learning models and computer vision applications to autonomous robotics.
+</div>
+
+## 01 — SYSTEM PROFILE
+
+I'm an Artificial Intelligence student at **Al-Zaytoonah University of Jordan**, passionate about the intersection of intelligent software and physical machines.
+
+My goal is to develop practical intelligent systems through experimentation, engineering, and continuous learning.
 
 ```text
-FIELD             Artificial Intelligence & Robotics
-FOCUS             Machine Learning / Computer Vision
-BUILD             Intelligent Agents / Autonomous Systems
-ENVIRONMENT       Python / OpenCV / Arduino / Linux
-MISSION           Build technology with real-world impact
+IDENTITY       AI & Robotics Developer
+EDUCATION      Artificial Intelligence
+FOCUS          Machine Learning / Computer Vision
+INTERESTS      Autonomous Systems / Robotics
+LOCATION       Amman, Jordan
+MISSION        Engineer technology for the real world
 ```
 
-## 02 / ENGINEERING DOMAINS
+## 02 — ENGINEERING DOMAINS
 
 <div align="center">
 
-| DOMAIN | EXPLORATION |
+| DOMAIN | FOCUS |
 |:---|:---|
-| `01` Artificial Intelligence | Intelligent agents, predictive systems |
-| `02` Computer Vision | Object detection, tracking, image processing |
-| `03` Robotics | Autonomous movement, embedded systems |
-| `04` Deep Learning | Neural networks, time-series forecasting |
-| `05` Software Engineering | Python applications, APIs, dashboards |
+| ARTIFICIAL INTELLIGENCE | Intelligent agents and predictive systems |
+| COMPUTER VISION | Detection, tracking and image processing |
+| ROBOTICS | Autonomous movement and embedded systems |
+| DEEP LEARNING | Neural networks and time-series forecasting |
+| SOFTWARE ENGINEERING | Applications, APIs and dashboards |
 
 </div>
 
-## 03 / SELECTED BUILDS
+## 03 — SELECTED PROJECTS
 
-**NEXORA AI**  
-Enterprise intelligence system for risk analysis, anomaly detection, and operational insights.
+<details open>
+<summary><b>01 / NEXORA AI — Enterprise Intelligence Agent</b></summary>
 
-`PYTHON` `MACHINE LEARNING` `STREAMLIT`
+Enterprise risk analysis, anomaly detection, and operational intelligence.
 
----
+`PYTHON` `SCIKIT-LEARN` `STREAMLIT`
+</details>
 
-**NETSENSE AI**  
-Network intelligence project focused on KPI forecasting and anomaly detection using deep learning.
+<details>
+<summary><b>02 / NetSense AI — Network Intelligence</b></summary>
+
+Network KPI forecasting and anomaly detection using deep learning.
 
 `LSTM` `TIME SERIES` `DEEP LEARNING`
+</details>
 
----
+<details>
+<summary><b>03 / SafeYouth AI — Computer Vision</b></summary>
 
-**SAFEYOUTH AI**  
-Computer vision system combining object detection and tracking for safety monitoring.
+Safety-monitoring prototype combining object detection and multi-object tracking.
 
 `YOLO` `OPENCV` `OBJECT TRACKING`
+</details>
 
----
+<details>
+<summary><b>04 / NeuroAssist AI — Decision Support</b></summary>
 
-**NEUROASSIST AI**  
-Non-diagnostic decision-support prototype exploring machine learning for Parkinson's-related analysis.
+Non-diagnostic research prototype exploring machine learning for Parkinson's-related analysis.
 
-`PYTHON` `MACHINE LEARNING` `STREAMLIT`
+`PYTHON` `STREAMLIT` `MACHINE LEARNING`
+</details>
 
----
+<details>
+<summary><b>05 / MathDrive AI — Intelligent Vehicle Interface</b></summary>
 
-**MATHDRIVE AI**  
-Intelligent vehicle dashboard prototype integrating computer vision with a real-time application interface.
+Vehicle dashboard prototype integrating computer vision with a real-time application.
 
 `REACT` `FASTAPI` `YOLO`
+</details>
 
----
-
-## 04 / ROBOTICS ARENA
+## 04 — ROBOTICS ARENA
 
 <div align="center">
-
-<img src="./assets/sumo-robot.svg" width="88%" alt="Autonomous Sumo Robot"/>
 
 ### AUTONOMOUS SUMO ROBOT
 
-`SENSING`　`CONTROL`　`AUTONOMY`
+<img src="./assets/sumo-robot.svg" width="85%" alt="Autonomous Sumo Robot"/>
 
-Exploring the engineering behind autonomous machines — sensing their environment, making decisions, and acting in the physical world.
+**SENSE → DECIDE → ACT**
+
+Exploring autonomous systems, sensor integration, embedded control, and real-world robotics engineering.
 
 </div>
 
-## 05 / TECHNOLOGY INTERFACE
-
-<div align="center">
+## 05 — TECHNICAL TOOLKIT
 
 **PROGRAMMING**
 
-<img src="https://skillicons.dev/icons?i=python,cpp,c,java,js&theme=dark" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,html,css&theme=dark"/>
+</p>
 
-**AI & DEVELOPMENT**
+**AI & DATA SCIENCE**
 
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn,git,github&theme=dark" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn&theme=dark"/>
+</p>
 
-**TOOLS & ENVIRONMENTS**
+**DEVELOPMENT ENVIRONMENT**
 
-<img src="https://skillicons.dev/icons?i=vscode,linux,docker,react,arduino&theme=dark" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker,react&theme=dark"/>
+</p>
 
-</div>
-
-## 06 / BEYOND THE TERMINAL
+## 06 — COMMUNITY & LEADERSHIP
 
 **IEEE ZUJ — Women in Engineering**
 
-Treasurer & Secretary.
+Secretary & Treasurer.
 
-Interested in robotics education, STEM activities, technical workshops, and creating opportunities for young women in technology.
+Interested in robotics education, STEM activities, technical workshops, and empowering students through technology.
 
 ---
 
@@ -129,10 +137,10 @@ Interested in robotics education, STEM activities, technical workshops, and crea
 
 ### THE FUTURE IS NOT BUILT. IT IS ENGINEERED.
 
-**AI · ROBOTICS · INNOVATION**
+[EXPLORE MY PORTFOLIO ↗](https://saraalnairat22-dev.github.io/)
 
-<a href="https://saraalnairat22-dev.github.io/">EXPLORE MY PORTFOLIO ↗</a>
+[CONNECT ON LINKEDIN ↗](https://www.linkedin.com/in/sara-alnairat-4336aa297/)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B18,50:063B63,100:00B8D9&height=110&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B8D9,50:063B63,100:050B18&height=120&section=footer" width="100%"/>
 
 </div>
