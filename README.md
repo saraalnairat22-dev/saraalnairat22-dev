@@ -16,9 +16,66 @@
 
 ---
 
-<div align="center">
-  <img src="assets/sara-projects.svg" width="100%" alt="Featured projects" />
-</div>
+<h2 align="center">◈ FEATURED PROJECTS</h2>
+
+<table>
+<tr>
+<td width="42%"><img src="assets/projects/nexora.gif" width="100%" alt="NEXORA AI animation" /></td>
+<td width="58%">
+<h3>01 · NEXORA AI</h3>
+<p>Enterprise risk analysis and anomaly detection dashboard.</p>
+<p><code>Python · Isolation Forest · Streamlit</code></p>
+</td>
+</tr>
+<tr>
+<td width="42%"><img src="assets/projects/netsense.gif" width="100%" alt="NetSense AI animation" /></td>
+<td width="58%">
+<h3>02 · NetSense AI</h3>
+<p>Network failure prediction from time-series KPIs.</p>
+<p><code>TensorFlow · LSTM · Pandas</code></p>
+</td>
+</tr>
+<tr>
+<td width="42%"><img src="assets/projects/safe.gif" width="100%" alt="SafeYouth AI animation" /></td>
+<td width="58%">
+<h3>03 · SafeYouth AI</h3>
+<p>Safety monitoring with object detection and tracking on video.</p>
+<p><code>YOLO · OpenCV · Streamlit</code></p>
+</td>
+</tr>
+<tr>
+<td width="42%"><img src="assets/projects/neuro.gif" width="100%" alt="NeuroAssist AI animation" /></td>
+<td width="58%">
+<h3>04 · NeuroAssist AI</h3>
+<p>Non-diagnostic Parkinson's decision-support prototype.</p>
+<p><code>Python · Machine Learning · SQLite</code></p>
+</td>
+</tr>
+<tr>
+<td width="42%"><img src="assets/projects/car.gif" width="100%" alt="MathDrive AI animation" /></td>
+<td width="58%">
+<h3>05 · MathDrive AI</h3>
+<p>Intelligent vehicle dashboard with real-time computer vision.</p>
+<p><code>React · FastAPI · YOLO · WebSockets</code></p>
+</td>
+</tr>
+<tr>
+<td width="42%"><img src="assets/projects/sumo.gif" width="100%" alt="Autonomous Sumo Robot animation" /></td>
+<td width="58%">
+<h3>06 · Autonomous Sumo Robot</h3>
+<p>Autonomous movement, sensor integration and motor control.</p>
+<p><code>Arduino · C/C++ · Sensors</code></p>
+</td>
+</tr>
+<tr>
+<td width="42%"><img src="assets/projects/churn.gif" width="100%" alt="Customer Churn Prediction animation" /></td>
+<td width="58%">
+<h3>07 · Customer Churn Prediction</h3>
+<p>Data analysis and predictive modeling of customer churn.</p>
+<p><code>Python · Pandas · scikit-learn</code></p>
+</td>
+</tr>
+</table>
 
 ---
 
