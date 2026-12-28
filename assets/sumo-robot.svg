@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300"><style>
+text{font-family:Segoe UI,Helvetica,Arial,sans-serif}
+.p{animation:p 2s ease-in-out infinite}@keyframes p{50%{opacity:.25}}
+.f{animation:f 3.5s ease-in-out infinite}@keyframes f{50%{transform:translateY(-10px)}}
+.e{animation:e 4s infinite;transform-box:fill-box;transform-origin:center}@keyframes e{0%,91%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+.r{animation:r 20s linear infinite}@keyframes r{to{transform:rotate(360deg)}}
+.d{stroke-dasharray:7 9;animation:d 1.4s linear infinite}@keyframes d{to{stroke-dashoffset:-32}}
+.a{animation:a 4s ease-in-out infinite}@keyframes a{0%,100%{transform:translateX(0)}45%{transform:translateX(125px)}65%{transform:translateX(195px)}}
+.b{animation:b 4s ease-in-out infinite}@keyframes b{0%,45%,100%{transform:translateX(0)}65%{transform:translateX(70px)}}
+</style>
+<defs><radialGradient id="g" cx=".7" cy=".4" r=".9"><stop offset="0" stop-color="#161C24"/><stop offset="1" stop-color="#050608"/></radialGradient></defs>
+<rect x="1" y="1" width="998" height="298" rx="22" fill="url(#g)" stroke="#39414B" stroke-width="2"/>
+<circle class="p" cx="38" cy="38" r="6" fill="#42D9F5"/>
+<text x="56" y="43" font-size="13" fill="#B6C0C9" letter-spacing="3">SARA@ROBOTICS / ROBOTICS ARENA</text>
+<text x="962" y="43" font-size="13" fill="#42D9F5" letter-spacing="3" text-anchor="end">SYSTEM ONLINE</text>
+<path d="M30 65H970" stroke="#2A313A"/><text x="500" y="115" font-size="22" fill="#C4CCD4" text-anchor="middle" letter-spacing="6">SENSE  →  DECIDE  →  ACT</text><ellipse cx="500" cy="235" rx="440" ry="32" fill="#0A0D11" stroke="#8F9AA5" stroke-width="3"/><g class="a"><rect x="150" y="160" width="120" height="58" rx="16" fill="#C4CCD4"/><path d="M270 182L318 225H262Z" fill="#8F9AA5"/><circle class="p" cx="240" cy="183" r="13" fill="#42D9F5"/><circle cx="180" cy="223" r="20" fill="#080B10" stroke="#56616D" stroke-width="5"/><circle cx="240" cy="223" r="20" fill="#080B10" stroke="#56616D" stroke-width="5"/></g><g class="b"><rect x="585" y="160" width="120" height="58" rx="16" fill="#42D9F5"/><path d="M585 182L537 225H593Z" fill="#A5EEFA"/><circle class="p" cx="615" cy="183" r="13" fill="#FF5C7A"/><circle cx="615" cy="223" r="20" fill="#080B10" stroke="#56616D" stroke-width="5"/><circle cx="675" cy="223" r="20" fill="#080B10" stroke="#56616D" stroke-width="5"/></g></svg>
